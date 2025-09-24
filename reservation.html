@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viens manger — Réservations</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span style="font-size:1.4rem">🍽️</span><strong>Viens manger</strong></div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="main-nav" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="galerie.html" class="nav-link">Galerie</a>
+      <a href="reservation.html" class="nav-link">Réservations</a>
+      <a href="contact.html" class="nav-link">Contacts</a>
+      <a href="histoire.html" class="nav-link">Notre histoire</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="form-card fade-in">
+      <h2 style="color:var(--brown-1)"><i class="fa-solid fa-calendar-check"></i> Réservation en ligne</h2>
+      <p style="color:var(--muted)">Formulaire de réservation fictif — aucune donnée ne sera envoyée réellement.</p>
+
+      <form id="resForm" onsubmit="handleSubmit(event)">
+        <label for="name">Nom complet</label>
+        <input id="name" type="text" placeholder="Ex : Marie Dupont" required>
+
+        <div class="row" style="margin-top:.5rem">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="email@exemple.com" required>
+          </div>
+          <div>
+            <label for="phone">Téléphone</label>
+            <input id="phone" type="tel" placeholder="01 23 45 67 89">
+          </div>
+        </div>
+
+        <div class="row" style="margin-top:.5rem">
+          <div>
+            <label for="date">Date</label>
+            <input id="date" type="date" required>
+          </div>
+          <div>
+            <label for="time">Heure</label>
+            <input id="time" type="time" required>
+          </div>
+        </div>
+
+        <label for="people" style="margin-top:.5rem">Nombre de personnes</label>
+        <select id="people" required>
+          <option value="">Sélectionner</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+        </select>
+
+        <div style="margin-top:.8rem;display:flex;gap:.6rem;align-items:center">
+          <button class="btn" type="submit"><i class="fa-solid fa-check"></i> Confirmer la réservation</button>
+          <span style="color:var(--muted)">Aucun paiement requis — confirmation fictive</span>
+        </div>
+
+        <p id="feedback" style="display:none;margin-top:.8rem;padding:.6rem;background:#f1efe9;border-radius:8px;color:#4a3c34"></p>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.split(' ')[0] || 'Client';
+      const feedback = document.getElementById('feedback');
+      feedback.style.display = 'block';
+      feedback.innerHTML = 'Merci ' + name + ' ! Votre demande de réservation a été enregistrée (exemple). Un mail de confirmation fictif vous sera envoyé.';
+      document.getElementById('resForm').reset();
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+  </script>
+
+  <footer>© 2025 Viens manger</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viens manger — Galerie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span style="font-size:1.4rem">🍽️</span><strong>Viens manger</strong></div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="main-nav" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="galerie.html" class="nav-link">Galerie</a>
+      <a href="reservation.html" class="nav-link">Réservations</a>
+      <a href="contact.html" class="nav-link">Contacts</a>
+      <a href="histoire.html" class="nav-link">Notre histoire</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 style="color:var(--brown-1)">Galerie — Plats & moments</h2>
+    <p style="color:var(--muted)">Images d'exemple provenant d'Unsplash (usage libre pour démonstration).</p>
+
+    <section class="grid fade-in" aria-label="Galerie d'images">
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1604908177592-8b4b6f0e5f6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Risotto crémeux" loading="lazy">
+        <div class="caption">Risotto crémeux</div>
+      </div>
+
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1543353071-087092ec393d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Filet de bar" loading="lazy">
+        <div class="caption">Filet de bar grillé</div>
+      </div>
+
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1544213456-bf2b0c9b8f9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Dessert signature" loading="lazy">
+        <div class="caption">Dessert signature</div>
+      </div>
+
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Truffe & gourmandise" loading="lazy">
+        <div class="caption">Truffe & gourmandise</div>
+      </div>
+
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Fruits de mer" loading="lazy">
+        <div class="caption">Assiette fruits de mer</div>
+      </div>
+
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Equipe en cuisine" loading="lazy">
+        <div class="caption">L'équipe en cuisine</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Viens manger</footer>
+  <script src="script.js"></script>
+</body>
+</html>

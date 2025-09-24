@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viens manger — Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span style="font-size:1.4rem">🍽️</span><strong>Viens manger</strong></div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="main-nav" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="galerie.html" class="nav-link">Galerie</a>
+      <a href="reservation.html" class="nav-link">Réservations</a>
+      <a href="contact.html" class="nav-link">Contacts</a>
+      <a href="histoire.html" class="nav-link">Notre histoire</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div style="background:linear-gradient(180deg,#fff8f2,transparent);padding:1rem;border-radius:10px">
+      <h2 style="color:var(--brown-1);margin:0">Menu du moment — Déjeuner & Dîner</h2>
+      <p style="margin-top:.4rem;color:var(--muted)">Plats imaginés par notre chef selon les arrivages. Des descriptions détaillées et des prix indiqués.</p>
+    </div>
+
+    <section class="menus fade-in" aria-labelledby="menu-dejeuner">
+      <div class="menu-card" id="menu-dejeuner">
+        <h3 id="menu-dejeuner">Menu Déjeuner</h3>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Risotto aux champignons sauvages</h4>
+            <p>Arborio carné cuit au bouillon réduit, beurre noisette, cèpes poêlés, émulsion de parmesan, huile de truffe en finition.</p>
+          </div>
+          <div class="price">48 €</div>
+        </div>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Filet de bar grillé à la flamme</h4>
+            <p>Peau dorée, jus réduit au yuzu, purée fine de topinambour et asperges croquantes.</p>
+          </div>
+          <div class="price">62 €</div>
+        </div>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Salade gourmande de saison</h4>
+            <p>Mesclun bio, noix torréfiées, chèvre affiné, poire confite et vinaigrette balsamique réduite.</p>
+          </div>
+          <div class="price">39 €</div>
+        </div>
+      </div>
+
+      <div class="menu-card" id="menu-diner">
+        <h3 id="menu-diner">Menu Dîner</h3>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Magret de canard aux épices douces</h4>
+            <p>Magret rôti rosé, réduction miel-balsamique, purée de patate douce vanillée et chips de panais.</p>
+          </div>
+          <div class="price">74 €</div>
+        </div>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Pizza gourmet à la truffe noire</h4>
+            <p>Pâte à fermentation lente, mozzarella di bufala, lamelles de truffe, huile d’olive fruitée et roquette.</p>
+          </div>
+          <div class="price">89 €</div>
+        </div>
+
+        <div class="dish">
+          <div class="desc">
+            <h4>Duo de desserts signature</h4>
+            <p>Sphère chocolat Grand Cru, mousse vanille Madagascar et sorbet fruits rouges — service en duo.</p>
+          </div>
+          <div class="price">42 €</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Viens manger</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viens manger — Notre histoire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span style="font-size:1.4rem">🍽️</span><strong>Viens manger</strong></div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="main-nav" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="galerie.html" class="nav-link">Galerie</a>
+      <a href="reservation.html" class="nav-link">Réservations</a>
+      <a href="contact.html" class="nav-link">Contacts</a>
+      <a href="histoire.html" class="nav-link">Notre histoire</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-story fade-in">
+      <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Ambiance restaurant" loading="lazy">
+      <div class="text">
+        <h2>Notre histoire</h2>
+        <p>Fondé en 2021 par deux amis passionnés, <strong>Viens manger</strong> est né d’une envie simple : créer une table où la convivialité rencontre l’excellence culinaire. Nous célébrons les saisons, travaillons avec des producteurs locaux et privilégions la justesse du goût.</p>
+
+        <div class="quote" style="margin-top:1rem;padding:1rem;border-left:4px solid var(--brown-1);background:#fbf6f2;border-radius:6px">
+          « Notre cuisine est une conversation entre terroir et modernité. Nous sommes là pour surprendre sans ostentation. » — Chef Antoine
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:1rem" class="fade-in">
+      <div class="card">
+        <h3 style="color:var(--brown-1);margin-top:0">Philosophie</h3>
+        <p style="color:var(--muted)">Respect des saisons, valorisation du produit, et partage. Nous favorisons la réduction du gaspillage et la valorisation de pièces nobles comme des produits oubliés.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Viens manger — Histoire fictive</footer>
+  <script src="script.js"></script>
+</body>
+</html>

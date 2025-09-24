@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viens manger — Contacts</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span style="font-size:1.4rem">🍽️</span><strong>Viens manger</strong></div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="main-nav" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="galerie.html" class="nav-link">Galerie</a>
+      <a href="reservation.html" class="nav-link">Réservations</a>
+      <a href="contact.html" class="nav-link">Contacts</a>
+      <a href="histoire.html" class="nav-link">Notre histoire</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card fade-in" style="padding:1rem">
+      <h2 style="color:var(--brown-1)"><i class="fa-solid fa-phone"></i> Contacts</h2>
+
+      <div class="info">
+        <div class="item">
+          <h4><i class="fa-solid fa-location-dot"></i> Adresse</h4>
+          <p>123 Rue des Gourmets<br>75001 Paris, France</p>
+        </div>
+
+        <div class="item">
+          <h4><i class="fa-solid fa-clock"></i> Horaires</h4>
+          <p>Mardi - Dimanche : 12:00 - 14:30 & 19:00 - 22:30<br>Lundi : fermé</p>
+        </div>
+
+        <div class="item">
+          <h4><i class="fa-solid fa-phone"></i> Téléphone</h4>
+          <p>01 23 45 67 89</p>
+        </div>
+
+        <div class="item">
+          <h4><i class="fa-solid fa-envelope"></i> Email</h4>
+          <p>contact@viensmanger.fr</p>
+        </div>
+      </div>
+
+      <!-- Carte Google Maps (coordonnées de Paris pour exemple) -->
+      <iframe src="https://maps.google.com/maps?q=48.8566,2.3522&z=14&output=embed" aria-label="Carte fictive"></iframe>
+    </div>
+  </main>
+
+  <footer>© 2025 Viens manger — Contact fictif</footer>
+  <script src="script.js"></script>
+</body>
+</html>
